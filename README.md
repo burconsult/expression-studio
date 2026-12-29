@@ -1,8 +1,10 @@
 # Expression Studio
 
+[**Try the live demo ↗**](https://expression-studio-two.vercel.app/)
+
 An experiment by **Burconsult**. How much expression can you get from a single portrait using Google MediaPipe and WebGL?
 
-![Expression Studio showing a smile and a 12° head turn](docs/studio.jpg)
+[![Expression Studio showing a smile and a 12° head turn](docs/studio.jpg)](https://expression-studio-two.vercel.app/)
 
 Pick one of seven demo portraits or open a front-facing photo. Try a preset, move the eyes, or turn the head up to 20° either way. Record up to ten seconds of movement, then switch portraits to play the same take on a different face.
 
